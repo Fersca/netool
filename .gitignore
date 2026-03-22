@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+.netool_state.json
+.netool_history
+.netool_snapshots/
+.netool_exports/
